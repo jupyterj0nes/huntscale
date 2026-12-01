@@ -1,0 +1,13 @@
+[package]
+name = "huntscale"
+version = "0.1.0"
+edition = "2021"
+description = "The scale the hunts of the c00pr DFIR tools share: tail probabilities and their correction across rows, hunt_score as -10 log10 of a probability, the words of the hunt column, and the families of folders and shapes of names rarity is measured over."
+authors = ["Tono Diaz (@jupyterj0nes)"]
+repository = "https://github.com/jupyterj0nes/huntscale"
+license = "AGPL-3.0-only"
+keywords = ["forensics", "dfir", "statistics", "hunting", "anomaly"]
+categories = ["science", "algorithms"]
+readme = "README.md"
+
+[dependencies]
