@@ -1,5 +1,7 @@
 # huntscale
 
+[![crates.io](https://img.shields.io/crates/v/huntscale.svg)](https://crates.io/crates/huntscale) [![docs.rs](https://img.shields.io/docsrs/huntscale)](https://docs.rs/huntscale)
+
 The scale the hunts of my DFIR tools share, as a Rust library.
 
 Each tool flags the rows of its timeline that deserve a look and writes three columns for it: `hunt`, `hunt_score` and `hunt_why`. For a timeline that mixes tools to be read as one, a word and a number must mean the same in all of them. This crate is where that is kept, so no tool carries its own copy.
@@ -33,7 +35,7 @@ A statistical test gives that share directly: its p-value against the reference 
 
 ```toml
 [dependencies]
-huntscale = { git = "https://github.com/jupyterj0nes/huntscale", tag = "v0.1.0" }
+huntscale = "0.1"
 ```
 
 ```rust
